@@ -1,0 +1,94 @@
+﻿body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #d8f8e1, #a1e3d8); /* Add gradient background */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    text-align: center;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    padding: 10px 20px; /* Add padding */
+    background-color: #4CAF50; /* Set background color */
+    color: white; /* Set text color */
+    border: none; /* Remove border */
+    border-radius: 5px; /* Add rounded corners */
+    font-weight: bold; /* Make text bold */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Add subtle shadow */
+}
+
+.controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 750px;
+    margin-bottom: 5px; /* Reduce bottom margin */
+}
+
+#scoreDisplay {
+    margin: 0 20px;
+    padding: 10px 20px; /* Add padding */
+    background-color: #f0f0f0; /* Set background color */
+    border: 2px solid #4CAF50; /* Add border */
+    border-radius: 5px; /* Add rounded corners */
+    font-size: 18px; /* Increase font size */
+    font-weight: bold; /* Make text bold */
+    color: #333; /* Set text color */
+}
+
+#gameCanvas {
+    border: 2px solid black;
+    margin: 10px 0 20px; /* Reduce top margin */
+}
+
+button {
+    margin: 5px;
+    padding: 10px 20px; /* Add padding to the buttons */
+    font-size: 16px; /* Increase font size */
+    background-color: #4CAF50; /* Set background color */
+    color: white; /* Set text color */
+    border: none; /* Remove border */
+    border-radius: 5px; /* Add rounded corners */
+    cursor: pointer; /* Change cursor on hover */
+    transition: background-color 0.3s; /* Add transition for background color */
+}
+
+button:hover {
+    background-color: #45a049; /* Change background color on hover */
+}
+
+button:active {
+    background-color: #3e8e41; /* Change background color when clicked */
+}
+
+footer {
+    margin-top: auto; /* Push footer to the bottom */
+    padding: 5px 0; /* Reduce padding */
+    background-color: #4CAF50; /* Set background color */
+    color: white; /* Set text color */
+    width: 100%;
+    text-align: center;
+    font-size: 12px; /* Reduce font size */
+    border-top: 2px solid #3e8e41; /* Add top border */
+}
+
+footer a {
+    color: white; /* Set link color to white */
+    text-decoration: underline; /* Underline links */
+}
+
+footer a:hover {
+    color: #ddd; /* Change link color on hover */
+}
